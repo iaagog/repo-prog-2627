@@ -401,8 +401,6 @@ public class DemoWhileUno
 
             System.out.printf(" = %d%n", sumatorio);
         }
-
-
     }
 
      /**
@@ -425,7 +423,14 @@ public class DemoWhileUno
         int contador = 0;
 
         while(contador < 10){
+            numeroAleatorio = (int) (Math.random() * 46) + 5;
+            System.out.printf("%d:", numeroAleatorio);
 
+            for(int i = 0; i < numeroAleatorio; i++){
+                System.out.printf(" * ");
+            }
+            System.out.printf("\n");
+            contador++;
         }
 
     }
@@ -440,8 +445,13 @@ public class DemoWhileUno
      *  6 6 6 6 6 6 6 6 6 6
      * 
      */
-    public  void bucleAnidado03()
-    {
+    public  void bucleAnidado03(){
+        for(int i = 0; i < 6; i++){
+            for(int j = 0; j < 10; j++){
+                System.out.printf("%d ", i+1);
+            }
+            System.out.printf("\n");
+        }
 
     }
 
@@ -456,9 +466,13 @@ public class DemoWhileUno
      *  ...................
      *  
      */
-    public  void bucleAnidado04()
-    {
-
+    public void bucleAnidado04(){
+        for(int i = 1; i < 10; i++){
+            for(int j = 1; j <= i; j++){
+                System.out.printf("%d ", j);
+            }
+            System.out.printf("\n");
+        }
     }
     
     
@@ -505,7 +519,7 @@ public class DemoWhileUno
         //TODO añadir aqui el codigo de pruebas: crear instancia y llamar a las funciones
         DemoWhileUno miDemo = new DemoWhileUno();
 
-        miDemo.bucleAnidado01();
+        miDemo.bucleAnidado04();
     }
 
 }
