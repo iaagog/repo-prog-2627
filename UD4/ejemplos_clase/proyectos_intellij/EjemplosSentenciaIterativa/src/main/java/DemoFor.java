@@ -104,10 +104,17 @@ public class DemoFor
      * Cuenta la cantidad de divisores del parámetro recibido
      * Con for
      */
-    public int contarDivisores(int numero)
-    {
-         
-         return 0;
+    public int contarDivisores(int numero){
+        int contador = 0;
+
+        for (int i = 0; i <= numero ; i++) {
+            if(i % numero == 0){
+                contador++;
+            }
+        }
+
+        System.out.printf("El numero tiene %d divisores", contador);
+        return contador;
     }
     
     
@@ -116,8 +123,10 @@ public class DemoFor
      *  Calcula y devuelve la suma de los divisores de 
      *  numero - Con for
      */
-    public int sumarDivisores(int numero)
-    {
+    public int sumarDivisores(int numero){
+        int sumaDivisores = 0;
+
+
         
          return 0;
     }
